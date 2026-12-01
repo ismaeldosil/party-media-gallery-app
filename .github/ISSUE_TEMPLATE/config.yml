@@ -10,5 +10,5 @@ contact_links:
     url: mailto:security@partygallery.app
     about: Report security vulnerabilities (private disclosure)
   - name: 📚 Documentation
-    url: https://github.com/yourusername/party-gallery/wiki
+    url: https://github.com/ismaeldosil/party-media-gallery-app/tree/develop/docs
     about: Check our documentation and developer guides

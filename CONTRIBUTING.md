@@ -66,8 +66,8 @@ Before your first contribution can be reviewed, you must sign our CLA by:
 ### **Step 2: Fork and Branch**
 ```bash
 # Fork the repository on GitHub
-git clone https://github.com/[your-username]/party-gallery.git
-cd party-gallery
+git clone https://github.com/[your-username]/party-media-gallery-app.git
+cd party-media-gallery-app
 
 # Create a feature branch
 git checkout -b feature/your-feature-name
@@ -176,8 +176,8 @@ Relates to #[issue_number]
 ### **Initial Setup**
 ```bash
 # Clone the repository
-git clone https://github.com/[maintainer]/party-gallery.git
-cd party-gallery
+git clone https://github.com/ismaeldosil/party-media-gallery-app.git
+cd party-media-gallery-app
 
 # Build shared module
 ./gradlew :shared:build
@@ -211,7 +211,7 @@ cd party-gallery
 - **Import organization**: Android Studio default
 
 ### **Architecture Patterns**
-- **MVVM** with ViewModels and Compose UI
+- **MVI** with stores, intents and immutable state, and Compose UI
 - **Repository pattern** for data layer
 - **Use Cases** for complex business logic
 - **Koin** for dependency injection
@@ -239,7 +239,7 @@ fun PartyCard()
 ## 🧪 Testing Requirements
 
 ### **Required Test Coverage**
-- **Unit tests** for ViewModels and Use Cases
+- **Unit tests** for stores and Use Cases
 - **Repository tests** with mocked data sources
 - **UI tests** for critical user flows
 - **Integration tests** for API interactions
