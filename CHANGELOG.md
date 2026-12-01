@@ -20,6 +20,8 @@
 
 ### Fixed
 
+- fix: Android opens the shared app (sign-in, sign-up, main tabs) instead of a template greeting;
+  the app root lives once in `commonMain` and Android, desktop and iOS call it (PGAPP-0012)
 - docs: README, contributing guide and reference index state the real license, versions,
   repository URLs, architecture pattern and project status (PGAPP-0009)
 - fix: removed the Compose dev Maven repository whose host no longer exists; `allTests` resolves
