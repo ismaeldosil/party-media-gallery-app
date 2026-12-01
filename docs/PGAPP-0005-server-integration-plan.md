@@ -118,5 +118,5 @@ Slices 1 to 3 need no credentials and can start once decisions 1 and 3 are taken
 
 - Kotlin 1.9.20, Compose Multiplatform and Ktor 2.3.6 are old releases. No upgrade is part of this
   plan.
-- The repository tracks Gradle cache files under `.gradle/` and `buildSrc/.gradle/`, which makes
-  every build show changed files.
+- The build rewrites the tracked file `webApp/src/jsMain/resources/version.js`, so a build shows
+  one changed file.
