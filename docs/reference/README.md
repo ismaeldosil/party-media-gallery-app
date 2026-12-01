@@ -1,7 +1,8 @@
 # Party Gallery - Documentacion de referencia
 
 Documentos de diseño y guias escritos al comienzo del proyecto. Describen la arquitectura
-prevista, no necesariamente el estado actual del codigo.
+prevista, no necesariamente el estado actual del codigo. Para el estado actual de la conexion
+entre la app y el servidor, ver [el plan de integracion](../PGAPP-0005-server-integration-plan.md).
 
 ## Contenido
 

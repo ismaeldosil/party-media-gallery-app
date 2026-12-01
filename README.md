@@ -3,14 +3,8 @@
 **The ultimate multiplatform app for capturing, sharing, and reliving your party moments**
 
 <!-- CI/CD Status Badges -->
-[![CI Full](https://github.com/Ismael-Playground/party-media-gallery-app/actions/workflows/ci-full.yml/badge.svg)](https://github.com/Ismael-Playground/party-media-gallery-app/actions/workflows/ci-full.yml)
-[![PR Check](https://github.com/Ismael-Playground/party-media-gallery-app/actions/workflows/pr-check.yml/badge.svg)](https://github.com/Ismael-Playground/party-media-gallery-app/actions/workflows/pr-check.yml)
-
-<!-- Platform Build Badges -->
-[![Android Build](https://img.shields.io/badge/Android-Build_Passing-3DDC84?logo=android&logoColor=white)](https://github.com/Ismael-Playground/party-media-gallery-app/actions/workflows/ci-full.yml)
-[![iOS Build](https://img.shields.io/badge/iOS-Build_Passing-000000?logo=apple&logoColor=white)](https://github.com/Ismael-Playground/party-media-gallery-app/actions/workflows/ci-full.yml)
-[![Desktop Build](https://img.shields.io/badge/Desktop-Build_Passing-0078D4?logo=windows&logoColor=white)](https://github.com/Ismael-Playground/party-media-gallery-app/actions/workflows/ci-full.yml)
-[![Web Build](https://img.shields.io/badge/Web-Build_Passing-F7DF1E?logo=javascript&logoColor=black)](https://github.com/Ismael-Playground/party-media-gallery-app/actions/workflows/ci-full.yml)
+[![CI Full](https://github.com/ismaeldosil/party-media-gallery-app/actions/workflows/ci-full.yml/badge.svg)](https://github.com/ismaeldosil/party-media-gallery-app/actions/workflows/ci-full.yml)
+[![PR Check](https://github.com/ismaeldosil/party-media-gallery-app/actions/workflows/pr-check.yml/badge.svg)](https://github.com/ismaeldosil/party-media-gallery-app/actions/workflows/pr-check.yml)
 
 <!-- Technology Stack Badges -->
 [![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin-Multiplatform-7F52FF.svg?logo=kotlin)](https://kotlinlang.org/docs/multiplatform.html)
@@ -18,9 +12,19 @@
 [![Firebase](https://img.shields.io/badge/Firebase-FFCA28.svg?logo=firebase&logoColor=black)](https://firebase.google.com/)
 
 <!-- Project Info Badges -->
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
-[![Kotlin](https://img.shields.io/badge/Kotlin-2.0.0-7F52FF.svg?logo=kotlin)](https://kotlinlang.org)
+[![License](https://img.shields.io/badge/License-Proprietary-lightgrey.svg)](LICENSE.md)
+[![Kotlin](https://img.shields.io/badge/Kotlin-1.9.20-7F52FF.svg?logo=kotlin)](https://kotlinlang.org)
 [![API](https://img.shields.io/badge/API-24%2B-brightgreen.svg)](https://android-arsenal.com/api?level=24)
+
+## 🚧 Project status
+
+The app is a UI prototype. Its screens (sign-in, home feed, party detail, studio, favorites) run on
+sample data generated inside the app, and it does not call a backend yet. The features listed
+below describe the product being built, not what works today.
+
+- Plan to connect the app to its server: [docs/PGAPP-0005-server-integration-plan.md](docs/PGAPP-0005-server-integration-plan.md)
+- Design and reference documents: [docs/reference/](docs/reference/README.md)
+- Server: [party-media-gallery-server](https://github.com/ismaeldosil/party-media-gallery-server)
 
 ## 📱 What is Party Gallery?
 
@@ -110,15 +114,15 @@ Party Gallery is a social media platform designed specifically for party enthusi
 ## 🔧 Development Setup
 
 ### Prerequisites
-- **JDK 17+**
+- **JDK 17** (the build pins the Gradle daemon to it)
 - **Android Studio** (latest stable)
 - **Xcode 15+** (for iOS development)
 - **Node.js 18+** (for web development)
 
 ### Clone & Setup
 ```bash
-git clone https://github.com/yourusername/party-gallery.git
-cd party-gallery
+git clone https://github.com/ismaeldosil/party-media-gallery-app.git
+cd party-media-gallery-app
 
 # Install dependencies
 ./gradlew build
@@ -220,17 +224,16 @@ open iosApp/iosApp.xcodeproj
 ### Firebase Configuration
 1. Create a Firebase project at [Firebase Console](https://console.firebase.google.com/)
 2. Add your platform-specific configuration files:
-   - `android/google-services.json`
-   - `ios/GoogleService-Info.plist`
-   - `web/firebase-config.js`
+   - `androidApp/google-services.json` (template: `androidApp/google-services.json.template`)
+   - `iosApp/GoogleService-Info.plist` (template: `iosApp/GoogleService-Info.plist.template`)
 
 ## 🎨 Architecture
 
-Party Gallery follows **Clean Architecture** principles with **MVVM** pattern:
+Party Gallery follows **Clean Architecture** principles with an **MVI** pattern (stores, intents and immutable state):
 
 ```
 📁 shared/commonMain/
-├── 🏗️ presentation/     # UI & ViewModels
+├── 🏗️ presentation/     # Stores, intents and state
 ├── 🧠 domain/           # Business Logic & Use Cases
 ├── 💾 data/             # Repositories & Data Sources
 └── 🔌 di/               # Dependency Injection
@@ -239,17 +242,18 @@ Party Gallery follows **Clean Architecture** principles with **MVVM** pattern:
 ### Key Components
 - **Repository Pattern** - Clean data layer abstraction
 - **Use Cases** - Single-responsibility business logic
-- **ViewModels** - UI state management
+- **Stores** - UI state management (MVI)
 - **Real-time Sync** - Live updates across all devices
 - **Offline Support** - Party content available without internet
 
 ## 🚦 Roadmap
 
-### Phase 1: MVP Core ✅
-- [x] User authentication & onboarding
-- [x] Basic party event creation
-- [x] Photo/video sharing
-- [x] Simple party feed
+### Phase 1: MVP Core 🚧
+- [x] Screens for sign-in, home feed, party detail, studio and favorites, on sample data
+- [ ] User authentication against the server
+- [ ] Party event creation
+- [ ] Photo/video sharing
+- [ ] Party feed with real data
 
 ### Phase 2: Social Features 🚧
 - [ ] Follow/follower system
@@ -286,7 +290,7 @@ We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE.md) file for details.
+This is proprietary software, all rights reserved. See [LICENSE.md](LICENSE.md) for the terms.
 
 ## 🎊 Join the Party!
 
