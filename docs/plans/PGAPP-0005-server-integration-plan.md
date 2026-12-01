@@ -1,4 +1,9 @@
 ---
+type: Plan
+title: "PGAPP-0005: Plan to connect the app to the server"
+description: "The app does not call party-media-gallery-server."
+tags: [plan, app]
+status: stable
 ticket: PGAPP-0005
 loop: LOOP-2026-12-01-020036-6fce1d
 authors:
@@ -23,7 +28,7 @@ has no data connection:
 | Dependency injection | Only authentication, `LoginStore` and `SignUpStore` are registered | `di/Modules.kt` |
 | Repositories | Implemented, but registered nowhere and used by no screen | `data/repository/` |
 | Data sources | Interfaces plus `Mock*` implementations; no remote implementation | `data/datasource/` |
-| Authentication | Firebase on Android; on desktop a mock that keeps a user in memory | `data/auth/FirebaseAuthService.*.kt` |
+| Authentication | A mock on every platform (Android, desktop, iOS, web): it keeps a user in memory; the Firebase calls are commented out until a project is configured | `data/auth/FirebaseAuthService.*.kt` |
 | HTTP client | Ktor is a dependency on every platform; no `HttpClient` is created | `shared/build.gradle.kts` |
 | Server address | Not configured anywhere | |
 

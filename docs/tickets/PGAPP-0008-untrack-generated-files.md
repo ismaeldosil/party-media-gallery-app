@@ -1,4 +1,9 @@
 ---
+type: Ticket Record
+title: "PGAPP-0008: Stop tracking generated and machine-specific files"
+description: "The repository tracked 148 Gradle cache files, two Xcode user-state files and local.properties, so every build left the working tree dirty."
+tags: [ticket, app]
+status: stable
 ticket: PGAPP-0008
 loop: LOOP-2026-12-01-020036-6fce1d
 authors:

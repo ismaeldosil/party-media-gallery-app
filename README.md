@@ -22,8 +22,8 @@ The app is a UI prototype. Its screens (sign-in, home feed, party detail, studio
 sample data generated inside the app, and it does not call a backend yet. The features listed
 below describe the product being built, not what works today.
 
-- Plan to connect the app to its server: [docs/PGAPP-0005-server-integration-plan.md](docs/PGAPP-0005-server-integration-plan.md)
-- Design and reference documents: [docs/reference/](docs/reference/README.md)
+- Plan to connect the app to its server: [docs/plans/PGAPP-0005-server-integration-plan.md](docs/plans/PGAPP-0005-server-integration-plan.md)
+- Documentation (product, design, guides, plans): start at the [reading guide](docs/READING-GUIDE.md); `docs/` is an OKF v0.2 bundle checked with `uv run scripts/okf-bundle.py check`
 - Server: [party-media-gallery-server](https://github.com/ismaeldosil/party-media-gallery-server)
 
 ## 📱 What is Party Gallery?
@@ -172,7 +172,7 @@ adb devices  # Verify device is connected
 ./gradlew :shared:linkDebugFrameworkIosSimulatorArm64
 
 # Run tests on simulator
-./gradlew :iosApp:iosSimulatorArm64Test
+./gradlew :shared:iosSimulatorArm64Test
 
 # Open in Xcode for full development
 open iosApp/iosApp.xcodeproj

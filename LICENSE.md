@@ -2,7 +2,7 @@
 
 **Party Gallery - Kotlin Multiplatform Social Party App**
 
-Copyright © 2025 [Your Name/Company]. All Rights Reserved.
+Copyright © 2025 ismaeldosil. All Rights Reserved.
 
 ---
 
@@ -139,15 +139,15 @@ Authorized users are responsible for obtaining necessary permissions and complyi
 
 ### **Governing Law**
 
-This license shall be governed by and construed in accordance with the laws of [Your Jurisdiction], without regard to its conflict of law provisions.
+This license shall be governed by and construed in accordance with the laws of the Oriental Republic of Uruguay, without regard to its conflict of law provisions.
 
 ### **Jurisdiction**
 
-Any legal action or proceeding arising under this license shall be brought exclusively in the courts of [Your Jurisdiction], and the parties hereby consent to personal jurisdiction and venue therein.
+Any legal action or proceeding arising under this license shall be brought exclusively in the courts of the Oriental Republic of Uruguay, and the parties hereby consent to personal jurisdiction and venue therein.
 
 ### **International Users**
 
-For users outside [Your Jurisdiction]:
+For users outside Uruguay:
 
 - **Local copyright laws** apply in addition to this license
 - **International treaty obligations** must be respected
@@ -160,21 +160,15 @@ For users outside [Your Jurisdiction]:
 
 ### **Permission Requests**
 For licensing inquiries and permission requests:
-- **Email**: [your-email@domain.com]
+- **GitHub**: contact the copyright holder through https://github.com/ismaeldosil
 - **Subject Line**: "Party Gallery Software License Request"
 - **Required Information**: Full name, organization, intended use, contact details
 
 ### **Legal Notice**
 For legal matters including infringement reports:
-- **Email**: [legal-email@domain.com]
+- **GitHub**: contact the copyright holder through https://github.com/ismaeldosil
 - **Subject Line**: "Party Gallery Legal Notice"
 - **Response Time**: 48-72 hours for acknowledgment
-
-### **Emergency Contact**
-For urgent legal matters:
-- **Phone**: [your-phone-number]
-- **Hours**: [business-hours] [timezone]
-- **Emergency**: [emergency-contact] (for critical infringement cases)
 
 ---
 
@@ -208,5 +202,5 @@ Authorized users will be notified of any license changes with reasonable advance
 
 **Last Updated**: January 2025  
 **License Version**: 1.0  
-**Copyright Holder**: [Ismael Dosil]  
+**Copyright Holder**: ismaeldosil (https://github.com/ismaeldosil)  
 **All Rights Reserved**

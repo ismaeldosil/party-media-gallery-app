@@ -1,4 +1,9 @@
 ---
+type: Ticket Record
+title: "PGAPP-0007: The build runs on JDK 17 whatever JDK launches Gradle"
+description: "Android lint and compilation failed in JdkImageTransform when Gradle was started with JDK 21, because Android Gradle Plugin 8.1.4 does not support it and nothing pinned the JVM."
+tags: [ticket, app]
+status: stable
 ticket: PGAPP-0007
 loop: LOOP-2026-12-01-020036-6fce1d
 authors:

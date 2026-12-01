@@ -1,4 +1,9 @@
 ---
+type: Ticket Record
+title: "PGAPP-0006: Remove the Maven repository that no longer exists"
+description: "The build listed the Compose dev Maven repository on maven.pkg.jetbrains.space first, and that host no longer resolves."
+tags: [ticket, app]
+status: stable
 ticket: PGAPP-0006
 loop: LOOP-2026-12-01-020036-6fce1d
 authors:

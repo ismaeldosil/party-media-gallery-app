@@ -1,4 +1,9 @@
 ---
+type: Ticket Record
+title: "PGAPP-0009: Documentation matches the repository"
+description: "The README and the contributing guide stated things the repository contradicts: an MIT license, Kotlin 2.0.0, fixed 'build passing' badges, MVVM, a finished MVP and links to a previous owner."
+tags: [ticket, app]
+status: stable
 ticket: PGAPP-0009
 loop: LOOP-2026-12-01-030838-274b8c
 authors:
