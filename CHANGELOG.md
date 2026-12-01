@@ -4,10 +4,18 @@
 
 ### Added
 
+- docs: `docs/` is an OKF v0.2 bundle: reading guide, style guide, product overview, roadmap,
+  brand identity, design system, GitFlow, testing strategy, data layer and manual testing,
+  migrated from the old documentation and checked against the code; `scripts/okf-bundle.py`
+  generates the indexes and checks the bundle (PGAPP-0010)
 - docs: plan to connect the app to the server (PGAPP-0005)
 
 ### Changed
 
+- docs: `LICENSE.md` and `CONTRIBUTING.md` name the copyright holder and point contact to the
+  owner's GitHub profile (PGAPP-0011)
+- chore: `fix/*` replaces `bugfix/*` in `pr-check.yml`; the README and `CONTRIBUTING.md` name the
+  real iOS test task `:shared:iosSimulatorArm64Test` (PGAPP-0010)
 - chore: Gradle caches, Xcode user state and `local.properties` are no longer tracked (PGAPP-0008)
 
 ### Fixed

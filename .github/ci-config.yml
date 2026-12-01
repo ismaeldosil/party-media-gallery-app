@@ -15,7 +15,7 @@
 # - ios/* branches: Auto-enables ios build only
 # - desktop/* branches: Auto-enables desktop build only
 # - web/* branches: Auto-enables web build only
-# - feature/*, bugfix/*: Uses this config file
+# - feature/*, fix/*: Uses this config file
 #
 # Agents: When working on a ticket, modify the platforms below based on which
 # areas of the codebase will be affected by your changes.

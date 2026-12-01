@@ -12,7 +12,7 @@ on:
     branches:
       - develop
       - 'feature/*'
-      - 'bugfix/*'
+      - 'fix/*'
       - 'android/*'
       - 'ios/*'
       - 'desktop/*'
