@@ -109,7 +109,7 @@ flowchart TD
 
 | Screen | State | File |
 |---|---|---|
-| Login | Each entry point has its own `SimpleLoginScreen`; the shared `LoginScreen` is not used by any | `desktopApp/.../Main.kt`, `iosMain/.../MainViewController.kt` |
+| Login | `SimpleLoginScreen` inside the shared app root; the shared `LoginScreen` is not used | `ui/PartyGalleryApp.kt` |
 | Forgot password | Built, not reachable from any entry point | `ui/screens/auth/ForgotPasswordScreen.kt` |
 | Sign-up steps 1 to 6 | Done, driven by `SignUpStore` | `ui/screens/auth/signup/` |
 | Home feed | Done, sample data, filters and refresh state | `ui/screens/main/HomeScreen.kt` |
@@ -124,10 +124,12 @@ The old docs listed a sidebar with settings and legal pages. **Not found in the 
 
 | Platform | Entry point | What it shows |
 |---|---|---|
+| Android | `androidApp/.../MainActivity.kt` | The full shared flow above |
 | Desktop | `desktopApp/src/jvmMain/.../desktop/Main.kt` | The full shared flow above |
 | iOS | `shared/src/iosMain/.../MainViewController.kt` and `iosApp/` (Xcode) | The full shared flow above |
 | Web | `webApp/src/jsMain/.../web/Main.kt` | Its own Compose HTML login and home, not the shared screens |
-| Android | `androidApp/.../MainActivity.kt` | A greeting and version text only |
+
+- Android, desktop and iOS host the same root composable, `shared/src/commonMain/.../ui/PartyGalleryApp.kt` (PGAPP-0012).
 
 - Desktop is the platform the integration plan uses to show each slice.
 

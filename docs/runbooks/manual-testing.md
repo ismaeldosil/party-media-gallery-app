@@ -24,7 +24,7 @@ Ports are masked on purpose (`****`); the real values are in the build files and
 | Desktop | `desktopApp/.../desktop/Main.kt` | Sign-in, sign-up, home, party detail, favorites, studio, profile | 1 to 10 |
 | iOS | `shared/src/iosMain/.../MainViewController.kt` | Same as desktop | 1 to 10 |
 | Web | `webApp/.../web/Main.kt` (Compose HTML) | Sign-in, home with filters and tabs | 1, 4, 7, 8, 10 |
-| Android | `androidApp/.../MainActivity.kt` | A greeting and the build version | Launch only |
+| Android | `androidApp/.../MainActivity.kt` | Same as desktop | 1 to 10 |
 
 ## Launch each platform
 
@@ -58,7 +58,7 @@ Ports are masked on purpose (`****`); the real values are in the build files and
 1. Start an emulator or connect a device, then run `./gradlew :androidApp:installDebug`.
    **Check:** the build ends with `BUILD SUCCESSFUL` and the app `Party Gallery` is installed.
 2. Open `Party Gallery`.
-   **Check:** the screen shows a greeting, `v<version>` and `Build: <number>`.
+   **Check:** the app opens on the sign-in screen.
 
 ## Test data
 

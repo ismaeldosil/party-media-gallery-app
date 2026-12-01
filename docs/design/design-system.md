@@ -55,8 +55,7 @@ flowchart TD
 
 - `PartyGalleryTheme(darkTheme = isSystemInDarkTheme())` provides four composition locals.
 - Inside it, read values through the `Theme` object, for example `Theme.colors.primary`.
-- **Desktop** (`desktopApp/.../Main.kt`) and **iOS** (`shared/src/iosMain/.../MainViewController.kt`) call it with `darkTheme = true`.
-- **Android** is different (To verify): `androidApp/.../MainActivity.kt` declares its own `PartyGalleryTheme` that wraps a plain `MaterialTheme`, and does not use the shared theme.
+- **Android** (`androidApp/.../MainActivity.kt`), **desktop** (`desktopApp/.../Main.kt`) and **iOS** (`shared/src/iosMain/.../MainViewController.kt`) call it with `darkTheme = true` around the shared `PartyGalleryApp` (PGAPP-0012).
 - Components use Material 3 widgets such as `Text` and `Icon`, but `MaterialTheme` is not configured with these colours.
 - Usage example: the KDoc of the `Theme` object in `Theme.kt`.
 
@@ -289,4 +288,3 @@ Its `design-tokens.json` (v1.0.0) is older still: violet `#8B5CF6` and pink `#EC
 - Building UI? Read values from **`Theme.colors`, `Theme.typography`, `Theme.shapes`, `Theme.spacing`**; never write a hex or dp literal.
 - Need a value that does not exist? **Add a token in `ui/theme/` first**, then update this page.
 - Changing the theme? Update the tables here and the differences table in the same change.
-- Wiring Android? Its entry point does not use the shared theme yet (To verify above).
