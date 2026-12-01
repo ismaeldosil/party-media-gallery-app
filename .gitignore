@@ -30,3 +30,6 @@ node_modules/
 google-services.json
 GoogleService-Info.plist
 firebase-config.js
+# Machine-specific files
+local.properties
+xcuserdata/
