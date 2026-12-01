@@ -21,9 +21,9 @@ Thank you for your interest in contributing to **Party Gallery**! We appreciate 
 
 Before your first contribution can be reviewed, you must sign our CLA by:
 
-1. **Email the maintainer** at `[your-email@domain.com]`
+1. **Contact the maintainer** through https://github.com/ismaeldosil
 2. **Subject**: "Party Gallery CLA - [Your Full Name]"
-3. **Include**: Full legal name, email, GitHub username
+3. **Include**: Full legal name and GitHub username
 4. **Wait for CLA document** to be sent to you
 5. **Sign and return** the executed CLA
 
@@ -72,7 +72,7 @@ cd party-media-gallery-app
 # Create a feature branch
 git checkout -b feature/your-feature-name
 # or
-git checkout -b bugfix/issue-description
+git checkout -b fix/issue-description
 ```
 
 ### **Step 3: Development Guidelines**
@@ -187,7 +187,7 @@ cd party-media-gallery-app
 
 # Platform-specific setup
 ./gradlew :androidApp:assembleDebug    # Android
-./gradlew :iosApp:iosSimulatorArm64Test  # iOS (macOS only)
+./gradlew :shared:iosSimulatorArm64Test  # iOS (macOS only)
 ./gradlew :desktopApp:run              # Desktop
 ./gradlew :webApp:jsBrowserRun         # Web
 ```
@@ -262,7 +262,7 @@ src/
 # Platform-specific tests
 ./gradlew :shared:testDebugUnitTest        # Shared tests
 ./gradlew :androidApp:testDebugUnitTest    # Android tests
-./gradlew :iosApp:iosSimulatorArm64Test    # iOS tests
+./gradlew :shared:iosSimulatorArm64Test    # iOS tests
 ```
 
 ---
@@ -325,13 +325,12 @@ src/
 
 ### **Getting Help**
 - **Create an issue** for questions about contribution
-- **Email maintainer** for legal/licensing questions
+- **Contact the maintainer** through https://github.com/ismaeldosil for legal/licensing questions
 - **GitHub discussions** for general development topics
 
 ### **Response Times**
 - **Issues**: 48-72 hours
 - **PRs**: 1 week for initial review
-- **Email**: 24-48 hours for urgent matters
 - **CLA questions**: Same day response
 
 ### **Professional Communication**
@@ -373,18 +372,15 @@ The following behaviors will result in **immediate rejection** of contributions:
 ## ℹ️ Contact Information
 
 ### **Primary Contact**
-- **Email**: `[your-email@domain.com]`
-- **GitHub**: `@[your-username]`
+- **GitHub**: https://github.com/ismaeldosil
 - **Response Time**: 48-72 hours
 
 ### **Legal/CLA Questions**
-- **Email**: `[legal-email@domain.com]`
+- **GitHub**: contact the maintainer through https://github.com/ismaeldosil
 - **Subject**: "Party Gallery Legal - [Topic]"
 
 ### **Technical Questions**
 - **Create GitHub Issue** with `question` label
-- **Email**: `[your-email@domain.com]`
-- **Subject**: "Party Gallery Technical - [Topic]"
 
 ---
 

@@ -2,7 +2,7 @@
 
 **Party Gallery - Kotlin Multiplatform Social Party App**
 
-Copyright © 2025 [Your Name/Company]. All Rights Reserved.
+Copyright © 2025 ismaeldosil. All Rights Reserved.
 
 ---
 
@@ -160,21 +160,15 @@ For users outside [Your Jurisdiction]:
 
 ### **Permission Requests**
 For licensing inquiries and permission requests:
-- **Email**: [your-email@domain.com]
+- **GitHub**: contact the copyright holder through https://github.com/ismaeldosil
 - **Subject Line**: "Party Gallery Software License Request"
 - **Required Information**: Full name, organization, intended use, contact details
 
 ### **Legal Notice**
 For legal matters including infringement reports:
-- **Email**: [legal-email@domain.com]
+- **GitHub**: contact the copyright holder through https://github.com/ismaeldosil
 - **Subject Line**: "Party Gallery Legal Notice"
 - **Response Time**: 48-72 hours for acknowledgment
-
-### **Emergency Contact**
-For urgent legal matters:
-- **Phone**: [your-phone-number]
-- **Hours**: [business-hours] [timezone]
-- **Emergency**: [emergency-contact] (for critical infringement cases)
 
 ---
 
@@ -208,5 +202,5 @@ Authorized users will be notified of any license changes with reasonable advance
 
 **Last Updated**: January 2025  
 **License Version**: 1.0  
-**Copyright Holder**: [Ismael Dosil]  
+**Copyright Holder**: ismaeldosil (https://github.com/ismaeldosil)  
 **All Rights Reserved**
