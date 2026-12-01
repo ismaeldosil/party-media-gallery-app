@@ -139,15 +139,15 @@ Authorized users are responsible for obtaining necessary permissions and complyi
 
 ### **Governing Law**
 
-This license shall be governed by and construed in accordance with the laws of [Your Jurisdiction], without regard to its conflict of law provisions.
+This license shall be governed by and construed in accordance with the laws of the Oriental Republic of Uruguay, without regard to its conflict of law provisions.
 
 ### **Jurisdiction**
 
-Any legal action or proceeding arising under this license shall be brought exclusively in the courts of [Your Jurisdiction], and the parties hereby consent to personal jurisdiction and venue therein.
+Any legal action or proceeding arising under this license shall be brought exclusively in the courts of the Oriental Republic of Uruguay, and the parties hereby consent to personal jurisdiction and venue therein.
 
 ### **International Users**
 
-For users outside [Your Jurisdiction]:
+For users outside Uruguay:
 
 - **Local copyright laws** apply in addition to this license
 - **International treaty obligations** must be respected
