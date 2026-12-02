@@ -1,5 +1,8 @@
 # Update log
 
+## 2026-12-02
+* **Creation**: [PGAPP-0013](tickets/PGAPP-0013-gradle-parallel-tooling.md): the parallel IDE sync property stays in `gradle.properties`.
+
 ## 2026-12-01
 * **Update**: [product overview](product/overview.md), [design system](design/design-system.md) and [manual testing](runbooks/manual-testing.md) say Android runs the shared app; [PGAPP-0012](tickets/PGAPP-0012-android-shared-app-root.md) records the change.
 * **Creation**: [Reading guide](READING-GUIDE.md), [How we write documentation here](WRITING-STYLE.md), the generated `index.md` files and `scripts/okf-bundle.py` (PGAPP-0010): `docs/` becomes an OKF v0.2 bundle.
