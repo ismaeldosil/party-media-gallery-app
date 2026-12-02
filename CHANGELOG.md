@@ -12,6 +12,8 @@
 
 ### Changed
 
+- chore: `gradle.properties` enables `org.gradle.tooling.parallel` for the IDE sync; Gradle 9.4 and
+  later read it, the current 8.12 wrapper ignores it (PGAPP-0013)
 - docs: `LICENSE.md` and `CONTRIBUTING.md` name the copyright holder and point contact to the
   owner's GitHub profile (PGAPP-0011)
 - chore: `fix/*` replaces `bugfix/*` in `pr-check.yml`; the README and `CONTRIBUTING.md` name the
